@@ -1,0 +1,11 @@
+# Compiled QNX binaries and object files
+nto/aarch64/o*/
+nto/x86_64/o*/
+*.o
+*.d
+*.a
+*.so
+
+# Local VS Code & machine-specific QNX paths
+.vscode/
+*.code-workspace
