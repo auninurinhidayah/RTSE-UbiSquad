@@ -5,7 +5,8 @@ endif
 include $(QCONFIG)
 
 NAME=RTSE-UbiSquad
-
+EXTRA_SRCVPATH += $(PROJECT_ROOT)/member1_sensor
+EXTRA_INCVPATH += $(PROJECT_ROOT)/include
 
 
 #This has to be included last
