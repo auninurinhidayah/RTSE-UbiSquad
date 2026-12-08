@@ -17,7 +17,7 @@ pthread_cond_t     g_data_ready_cond = PTHREAD_COND_INITIALIZER;
 volatile bool      g_system_running  = true;
 
 /* Toggle to 1 once Member 2 adds actuator_ctrl.c to member2_actuator/ */
-#define ENABLE_MEMBER2_ACTUATOR 0
+#define ENABLE_MEMBER2_ACTUATOR 1
 
 /* Clean shutdown handler (Ctrl+C or SIGTERM) */
 static void handle_sigint(int sig) {
@@ -62,7 +62,7 @@ int main(void) {
     }
     pthread_attr_destroy(&sensor_attr);
 
-#if ENABLE_MEMBER2_ACTUATOR
+#if ENABLE_MEMBER2_ACTUATOR 
     /* Spawn Member 2: Hard Real-Time Actuator & Safety Thread */
     pthread_t actuator_tid;
     pthread_attr_t actuator_attr;

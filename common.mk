@@ -6,6 +6,7 @@ include $(QCONFIG)
 
 NAME=RTSE-UbiSquad
 EXTRA_SRCVPATH += $(PROJECT_ROOT)/member1_sensor
+EXTRA_SRCVPATH += $(PROJECT_ROOT)/member2_actuator
 EXTRA_INCVPATH += $(PROJECT_ROOT)/include
 
 
