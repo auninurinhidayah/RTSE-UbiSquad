@@ -5,6 +5,8 @@
 #include <time.h>
 #include <arpa/inet.h>
 #include <sys/socket.h>
+#include <sys/neutrino.h>
+#include <sys/dispatch.h>
 #include "../include/shared_defs.h"
 
 #define HOST_IP     "10.0.2.2"
