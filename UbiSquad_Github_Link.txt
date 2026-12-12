@@ -1,0 +1,7 @@
+Group Name : UbiSquad
+Github Repository : https://github.com/auninurinhidayah/RTSE-UbiSquad
+
+Module 1 (Edge Sensor & ContextAwareness Lead) : Auni Nurin Hidayah 
+Module 2 (Hard RealTime Actuator & Safety Lead) : Az-Aqiel Anaqi
+Module 3 (QNX IPC & Security Gateway Lead) : Hurin Balqis
+Module 4 (Analytics, GenAI Offloader & FaultInjection Lead) : Nur Adreena
