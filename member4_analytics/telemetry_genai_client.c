@@ -59,7 +59,6 @@ int main(int argc, char *argv[]) {
         return 1;
     }
 
-    /* Connect to Member 3's ipc_security_broker using QNX native IPC */
     int coid = name_open(BROKER_ATTACH_NAME, 0);
     if (coid == -1) {
         printf("[INFO] '%s' not running yet; running standalone test mode.\n", BROKER_ATTACH_NAME);
@@ -68,7 +67,6 @@ int main(int argc, char *argv[]) {
     long long start_ms = now_ms();
 
     for (int seq = 1; seq <= 10; seq++) {
-        /* Baseline mode injects a transient error (temporary delay/hiccup) */
         if (baseline_mode && (seq % 3 == 0)) {
             printf("[BASELINE] Transient error at seq=%d (temporary stall)\n", seq);
             usleep(400000);
